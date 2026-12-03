@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-12-03
+
 ### Security
 
 - `ws` 8.23.1 in the lock (GHSA-37g9-w4hg-h9qr, memory exhaustion from unbounded pong replies; dependency of the integration SDK).
@@ -59,6 +61,7 @@ the notes of the version's GitHub Release.
   one interval: only a real narrowing of the permissions stops what is in
   flight, and a first reading cut short starts again at once.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-nextdns/compare/v0.1.2...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-nextdns/compare/v0.1.3...HEAD
+[0.1.3]: https://github.com/LM1LC3N7/gladys-nextdns/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-nextdns/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-nextdns/releases/tag/v0.1.1
