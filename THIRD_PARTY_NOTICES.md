@@ -42,3 +42,5 @@ analytics. Only the documented behaviour is reproduced.
 The structure of the app, the handler wiring, the retry and pause policy and
 the command safety follow an integration of the same author, under the
 Apache License 2.0 of this repository.
+
+NextDNS and its logo are trademarks of NextDNS Inc. This integration is unofficial and is not affiliated with, endorsed or sponsored by NextDNS Inc.

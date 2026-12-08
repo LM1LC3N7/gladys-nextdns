@@ -104,3 +104,5 @@ the queries stay at 0.
   category): 75 means 75 %.
 - Blocklists, the allowlist, the denylist and the settings (logs, cache…) are
   not followed.
+
+NextDNS and its logo are trademarks of NextDNS Inc. This integration is unofficial and is not affiliated with, endorsed or sponsored by NextDNS Inc.

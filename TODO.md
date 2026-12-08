@@ -59,6 +59,7 @@ up to date at the end of every milestone.
 
 ## Decisions
 
+- Logo/trademark (2026-12-08): no logo: https://nextdns.io/ shows no logo image (the header wordmark is plain text), no press kit; owner NextDNS Inc. read in the footer of the home page.
 - **Duplicate check**: done by the main session before the batch (post #262
   of /t/10385); not repeated by the development agent.
 - **Reuse**: bieniu/nextdns 5.1.0 (Apache-2.0, commit `3da27e4`) is the

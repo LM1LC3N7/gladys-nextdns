@@ -109,3 +109,5 @@ activés dans le profil : sinon les requêtes restent à 0.
   « part de requêtes ») : 75 veut dire 75 %.
 - Les listes de blocage (blocklists), la liste d'autorisation, la liste de
   refus et les réglages (journaux, cache…) ne sont pas suivis.
+
+NextDNS et son logo sont des marques de NextDNS Inc. Cette intégration est non officielle, sans lien avec NextDNS Inc. ni approuvée par NextDNS Inc.

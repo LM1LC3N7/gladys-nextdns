@@ -76,3 +76,5 @@ the multi-arch image to GHCR and publishes the GitHub Release.
 ## License
 
 Apache-2.0.
+
+NextDNS and its logo are trademarks of NextDNS Inc. This integration is unofficial and is not affiliated with, endorsed or sponsored by NextDNS Inc.
